@@ -1,0 +1,20 @@
+import random
+import re
+print('ЧЕГО СКАЗАТЬ-ТО ХОТЕЛ ,МИЛОК!?')
+
+bye_count=0
+
+while True:
+    user_input=input('>')
+    if user_input.isupper():
+        if user_input.strip() == 'ПОКА':
+            bye_count +=1
+            if bye_count>=3:
+                print('ДО СВИДАНИЯ,МИЛЫЙ!')
+                break
+            else:
+                year = random.randint(1930,1950)
+                print(f'НЕТ,НИ РАЗУ С {year} ГОДА')
+        else:
+            bye_count =0
+            print('АСЬ!? ГОВОРИ ГРОМЧЕ,ВНУЧЕК!')
